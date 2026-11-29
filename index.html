@@ -141,19 +141,70 @@
 <section class="section alt" id="verify">
   <div class="wrap">
     <h2>Verify any quotation with AI</h2>
-    <p class="sub">Paste your quotation into ChatGPT or Claude with this prompt. It will check the brands, the sizing, and the warranty.</p>
+    <p class="sub">Paste your quotation and installer details into ChatGPT or Claude with this prompt. It asks for a plain-language explanation and a careful check of public credibility signals, without pretending to approve the engineering.</p>
     <div class="prompt-box">
       <button type="button" class="btn btn-small copy-btn" id="copyPrompt">Copy prompt</button>
-      <pre id="promptText">You are a solar procurement advisor. Review this solar quotation for a [residential / small commercial / industrial] system.
+      <pre id="promptText">Help me, as someone with little or no solar knowledge, understand this solar quotation and check the installer's publicly available credibility signals.
+I want a clear explanation, not an engineering approval. Do not decide for me whether to buy.
 
-1. List each main component (inverter, battery, panels) and state whether the brand is Tier 1.
-2. Flag any unbranded, generic, or suspicious components.
-3. Check whether the panel wattage, inverter size, and battery capacity are internally consistent for the stated monthly usage.
-4. Check the warranty terms (inverter years, battery years).
-5. Point out anything overpriced, missing, or risky.
+Information I can provide:
+- My country/city:
+- Installer's business name:
+- Installer's website:
+- Installer's Facebook page:
+- My average monthly electricity use or bill, if known:
+- My main goal: [lower bills / backup power / other]
 
-Here is the quotation:
-[paste your quotation here]</pre>
+Quotation:
+[paste quotation here]
+
+How to review it:
+
+1. Explain the quotation in plain language
+- Summarize what the installer is offering.
+- Explain unfamiliar terms briefly when they first appear.
+- Separate what the quotation clearly states from what is missing or unclear.
+- Do not assume I know how solar panels, inverters, or batteries work.
+
+2. Check the equipment and system description
+- List the panel, inverter, battery, and other major equipment by exact brand and model, if stated.
+- Explain what each item does and note important missing details.
+- Check whether the stated equipment appears compatible only where the quotation or reliable sources let you verify this.
+- Do not claim the system is correctly sized based only on monthly electricity use. Explain what additional information would be needed, such as my usage pattern, site conditions, and backup needs.
+- Do not use “Tier 1” as a simple quality grade. If you mention it, explain what it means, cite a current source for the exact manufacturer, and state that it does not prove the specific system is suitable or high quality.
+
+3. Review the work, warranties, and total cost
+- Check whether the quotation explains installation, mounting, wiring, safety and protection equipment, permits or utility coordination, testing, commissioning, and after-sales support.
+- Explain warranty length and coverage separately for equipment and installation, if stated. Point out exclusions or unclear claim procedures.
+- Do not call the price high or low unless you can find a recent, local, genuinely comparable price and explain how the systems and included work compare.
+- Treat generation, savings, and payback figures as estimates, not guarantees.
+
+4. Check the installer's public credibility signals
+Use web browsing if available. Review the installer's website and Facebook page, and cross-check important claims using independent or official sources where possible.
+
+Check for:
+- Whether the business name, contact details, location, and services are consistent across its quotation, website, Facebook page, and other sources.
+- Whether the website and Facebook page appear to belong to the same business, and whether the quotation identifies the same business.
+- Verifiable business registration, relevant licences, certifications, or manufacturer-authorized status, where applicable in my country. Name the registry or source checked. Do not assume a badge or logo proves authorization.
+- Evidence of completed installations, including whether examples are specific and credible rather than just promotional claims.
+- Public customer feedback and how the business responds to questions or complaints. Prefer independent sources where available.
+- Any specific warning signs, such as conflicting business details or claims that could not be verified.
+
+For every important online finding, give the source link and say what it supports. Separate:
+- Verified information
+- The installer's own claims
+- Customer or third-party reports
+- Information you could not verify
+
+Do not treat a polished website, active Facebook page, positive reviews, or missing search results as proof that a business is trustworthy or untrustworthy. Do not accuse the business of fraud based on weak or incomplete evidence. If browsing is unavailable, say so and do not pretend to have checked the pages.
+
+5. Give me the results in this format
+- **In one sentence:** what the quotation appears to offer.
+- **What looks clear:** the main points I can understand from the document.
+- **What needs clarification:** the most important missing or confusing details.
+- **Installer credibility check:** evidence found, sources, and limitations.
+- **Questions to ask the installer:** up to five plain-language questions.
+- **Overall:** “No major concern found in the information checked,” “Needs clarification,” or “Significant concerns to investigate.” Explain the evidence and your confidence. This is a preliminary review, not a guarantee or a substitute for qualified technical advice.</pre>
     </div>
   </div>
 </section>
