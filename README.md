@@ -4,14 +4,14 @@ Static site for the December 2, 2026 Chamber of Commerce presentation.
 
 ## Files
 
-- `index.html` - calculator, checklist, AI verify prompt, workmanship gallery, quotation form.
+- `index.html` - calculator, checklist, AI verify prompt, workmanship gallery, quotation-request form.
 - `assets/styles.css`, `assets/app.js`, `assets/da-energy-logo.svg`.
 - `assets/images/` - real installation photos (slot names from the vault `Images/_NEEDED.md`). Missing images fall back to styled placeholders.
 
 ## Form
 
-- The form posts to `formsubmit.co/daenergyph@gmail.com`, which forwards to `daenergyph@gmail.com`.
-- First submission triggers a one-time activation email to that address. Click it once to activate.
+- The form posts to a FormSubmit endpoint (token `e9f83b7fcf9dd92b107753aa6ec8e226`) that forwards to `daenergyph@gmail.com`. Activated 2026-11-29.
+- Important: mark `submissions@formsubmit.co` as "Not spam" in Gmail (and add a "Never send to spam" filter), otherwise submissions land in Spam.
 
 ## Deploy (GitHub Pages)
 
