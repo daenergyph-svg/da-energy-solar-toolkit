@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DA Energy · Solar Toolkit</title>
+<meta name="description" content="Understand your solar needs, check any quotation, and send it to DA Energy for free honest feedback.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top">
+      <img src="assets/da-energy-logo.svg" alt="DA Energy" class="logo">
+    </a>
+    <nav class="nav">
+      <a href="#calculator">Calculator</a>
+      <a href="#checklist">Checklist</a>
+      <a href="#verify">Verify a quote</a>
+      <a href="#work">Our work</a>
+      <a href="#send">Send a quotation</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">DA ENERGY · DAVAO DEL SUR CHAMBER · 2 DEC 2026</p>
+      <h1>Power built to last.</h1>
+      <p class="lead">We taught a room of business owners how to choose the right solar partner. Here is the toolkit we left them with: understand your usage, check any quotation, and get honest feedback, free.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#calculator">Estimate my system</a>
+        <a class="btn btn-ghost" href="#send">Send us a quotation</a>
+      </div>
+    </div>
+    <div class="hero-media img-frame">
+      <span class="img-label">DA ENERGY INSTALLATION</span>
+      <img src="assets/images/01-cover-hero.jpg" alt="DA Energy solar installation" onerror="this.remove()">
+    </div>
+  </div>
+</section>
+
+<section class="strip">
+  <div class="wrap strip-inner">
+    <div class="strip-item"><strong>Engineer-led</strong><span>office, employees, real after-sales</span></div>
+    <div class="strip-item"><strong>10-yr inverter</strong><span>swap, not repair</span></div>
+    <div class="strip-item"><strong>Locally supported</strong><span>brands with local engineers</span></div>
+    <div class="strip-item"><strong>Free review</strong><span>send us any quotation</span></div>
+  </div>
+</section>
+
+<section class="section" id="providers">
+  <div class="wrap">
+    <h2>Three types of solar provider</h2>
+    <p class="sub">Know which one you are talking to, and you already know most of what you need.</p>
+    <div class="grid3">
+      <div class="card">
+        <div class="card-head navy">ESTABLISHED COMPANY</div>
+        <p class="tag">Engineer · office · employees</p>
+        <p class="pos">Reassuring after-sales and presence</p>
+        <p class="neg">Less flexible on price</p>
+      </div>
+      <div class="card">
+        <div class="card-head navy">SOLOPRENEUR INSTALLER</div>
+        <p class="tag">One person · direct</p>
+        <p class="pos">Cheaper, easier to talk to</p>
+        <p class="neg">Can he keep up? Will he last?</p>
+      </div>
+      <div class="card">
+        <div class="card-head navy">BIG NATIONAL CORPORATE</div>
+        <p class="tag">Trusted name · third-party installers</p>
+        <p class="pos">Safety of a known name</p>
+        <p class="neg">Not locally integrated</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="calculator">
+  <div class="wrap">
+    <h2>Understand your usage</h2>
+    <p class="sub">A simple estimate of what you need. This is not a quotation. Final sizing always comes from a site assessment.</p>
+
+    <div class="calc">
+      <div class="calc-inputs">
+        <label class="field">
+          <span>Monthly usage (kWh from your bill)</span>
+          <input type="number" id="kwh" min="0" placeholder="e.g. 1000">
+        </label>
+        <label class="field">
+          <span>Or enter your monthly bill (PHP) instead</span>
+          <input type="number" id="bill" min="0" placeholder="e.g. 13000">
+          <small>Rate used: PHP 13 / kWh (DASURECO)</small>
+        </label>
+        <label class="field">
+          <span>Share of usage at night (4pm-8am)</span>
+          <input type="range" id="nightPct" min="30" max="90" value="70" step="5">
+          <output id="nightPctOut">70%</output>
+        </label>
+
+        <div class="appliances">
+          <div class="appl-head">
+            <strong>Optional: your appliances</strong>
+            <button type="button" id="addAppliance" class="btn btn-small">+ Add appliance</button>
+          </div>
+          <div id="applianceRows"></div>
+        </div>
+
+        <p class="fine">Conservative assumptions: 3.5 peak sun hours, 85% depth of discharge, 620W panels, inverter = peak load + 25%.</p>
+      </div>
+
+      <div class="calc-results" id="results">
+        <p class="results-empty">Enter your monthly usage to see an estimate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="checklist">
+  <div class="wrap">
+    <h2>The 10 questions to ask</h2>
+    <p class="sub">A serious provider answers all of these before he asks for a peso.</p>
+    <ol class="checklist">
+      <li>Is this an established company with an engineer, office, and employees, or a one-person operation, or a national corporate using third-party installers?</li>
+      <li>What inverter and battery brands do you install, and do those brands have local engineering support here?</li>
+      <li>What is the warranty on the inverter? On the battery? (No less than 5 years.)</li>
+      <li>Is the warranty repair or swap? Do you replace a failed unit with a new one?</li>
+      <li>Will you size my system from my real load before quoting, or are you giving me a number first?</li>
+      <li>Can you show me past installations? Do they look clean and strongly built?</li>
+      <li>Do you have DTI or SEC registration, and will there be a proper contract?</li>
+      <li>Why is your quotation different from the others I received? (Beware the one who drops his price very fast.)</li>
+      <li>If your provider cannot make money on this installation, how will he still be here to service me in 5 or 10 years?</li>
+      <li>Do I trust you? Can we work through ups and downs together, and will you make it right on your worst day?</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section alt" id="verify">
+  <div class="wrap">
+    <h2>Verify any quotation with AI</h2>
+    <p class="sub">Paste your quotation into ChatGPT or Claude with this prompt. It will check the brands, the sizing, and the warranty.</p>
+    <div class="prompt-box">
+      <button type="button" class="btn btn-small copy-btn" id="copyPrompt">Copy prompt</button>
+      <pre id="promptText">You are a solar procurement advisor. Review this solar quotation for a [residential / small commercial / industrial] system.
+
+1. List each main component (inverter, battery, panels) and state whether the brand is Tier 1.
+2. Flag any unbranded, generic, or suspicious components.
+3. Check whether the panel wattage, inverter size, and battery capacity are internally consistent for the stated monthly usage.
+4. Check the warranty terms (inverter years, battery years).
+5. Point out anything overpriced, missing, or risky.
+
+Here is the quotation:
+[paste your quotation here]</pre>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="work">
+  <div class="wrap">
+    <h2>Our workmanship</h2>
+    <p class="sub">Clean, strongly built, and engineered. This is the standard we hold ourselves to.</p>
+    <div class="gallery">
+      <div class="img-frame"><span class="img-label">INVERTER + BATTERY WALL</span><img src="assets/images/07-workmanship-1.jpg" alt="Inverter and battery wall" onerror="this.remove()"></div>
+      <div class="img-frame"><span class="img-label">CLEAN CONDUIT</span><img src="assets/images/08-workmanship-2.jpg" alt="Clean conduit and mounting" onerror="this.remove()"></div>
+      <div class="img-frame"><span class="img-label">INDUSTRIAL / EPC</span><img src="assets/images/05-industrial.jpg" alt="Industrial installation" onerror="this.remove()"></div>
+      <div class="img-frame"><span class="img-label">POWER QUALITY ANALYSIS</span><img src="assets/images/06-pqa.jpg" alt="Power quality analysis" onerror="this.remove()"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="industrial">
+  <div class="wrap">
+    <h2>For factories and warehouses</h2>
+    <p class="sub">Solar for industry is a different animal. Three-phase power, big motors, harmonics, power factor. You do not guess a factory load; you measure it.</p>
+    <div class="grid3">
+      <div class="card"><div class="card-head navy">1 · PQA FIRST</div><p class="pos">We measure your real load profile before designing anything.</p></div>
+      <div class="card"><div class="card-head navy">2 · ENGINEERED</div><p class="pos">Right-sized inverter, protection, and string design.</p></div>
+      <div class="card"><div class="card-head navy">3 · AFTER-SALES</div><p class="pos">Peak shaving or backup, then delivery with support.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="send">
+  <div class="wrap narrow">
+    <h2>Send us any quotation</h2>
+    <p class="sub">Already got a quote from someone? Send it to us and we will review it honestly, free. No pressure, no obligation.</p>
+
+    <form action="https://formsubmit.co/daenergyph@gmail.com" method="POST" class="form">
+      <input type="hidden" name="_subject" value="New solar quotation review request">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://daenergyph-svg.github.io/daenergy-solar-toolkit/thanks.html">
+      <input type="text" name="_honey" style="display:none">
+
+      <label class="field"><span>Name</span><input type="text" name="Name" required></label>
+      <label class="field"><span>Email or phone</span><input type="text" name="Contact" required></label>
+      <label class="field">
+        <span>Facility type</span>
+        <select name="Facility type">
+          <option value="residential">Residential</option>
+          <option value="small-commercial">Small commercial</option>
+          <option value="industrial">Industrial</option>
+        </select>
+      </label>
+      <label class="field"><span>Monthly bill (PHP, optional)</span><input type="text" name="Monthly bill"></label>
+      <label class="field"><span>Paste your quotation details</span><textarea name="Quotation details" rows="3" placeholder="Brands, sizes, price, warranty terms..."></textarea></label>
+      <label class="field"><span>Anything we should know</span><textarea name="Message" rows="4"></textarea></label>
+
+      <button type="submit" class="btn btn-primary btn-block">Send for free review</button>
+      <p class="fine">Want to send the full quotation PDF or photo? Email it to <a href="mailto:daenergyph@gmail.com">daenergyph@gmail.com</a>. We respond within one business day.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <img src="assets/da-energy-logo.svg" alt="DA Energy" class="logo">
+    <div class="footer-contact">
+      <a href="mailto:daenergyph@gmail.com">daenergyph@gmail.com</a>
+      <span>DA Energy Concept Corporation</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 190" role="img" aria-labelledby="title">
+  <title id="title">DA ENERGY</title>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#75d356"/>
+      <stop offset="1" stop-color="#35b887"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(20 17) scale(0.151515)">
+    <polygon points="0,299 295,299 430,0 135,0" fill="#12075f"/>
+    <polygon points="357,299 652,299 787,0 492,0" fill="#12075f"/>
+    <polygon points="0,661 295,661 430,362 135,362" fill="#12075f"/>
+    <polygon points="357,661 652,661 787,362 492,362" fill="url(#panel)"/>
+    <polygon points="714,661 1009,661 1144,362 849,362" fill="#12075f"/>
+    <polygon points="0,1023 295,1023 430,724 135,724" fill="#12075f"/>
+    <polygon points="357,1023 652,1023 787,724 492,724" fill="#12075f"/>
+  </g>
+  <text x="245" y="139" fill="#12075f" font-family="Arial, Helvetica, sans-serif" font-size="116" font-weight="800" letter-spacing="-5">DA</text>
+  <text x="430" y="139" fill="#12075f" font-family="Arial, Helvetica, sans-serif" font-size="108" font-weight="400" letter-spacing="-4">ENERGY</text>
+</svg>
